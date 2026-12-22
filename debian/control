@@ -14,7 +14,7 @@ Rules-Requires-Root: no
 Homepage: https://github.com/MrSuttonmann/diskview
 Vcs-Git: https://github.com/MrSuttonmann/diskview.git
 Vcs-Browser: https://github.com/MrSuttonmann/diskview
-X-Python3-Version: >= 3.9
+X-Python3-Version: >= 3.10
 
 Package: diskview
 Architecture: all

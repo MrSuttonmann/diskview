@@ -15,7 +15,7 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends \
-            debhelper dh-python lintian pybuild-plugin-pyproject \
+            build-essential debhelper dh-python lintian pybuild-plugin-pyproject \
             python3-all python3-hatchling python3-pyte python3-pytest
       - name: Build (also runs the tests)
         run: dpkg-buildpackage -us -uc -b
