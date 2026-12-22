@@ -12,7 +12,7 @@ A friendly terminal UI for seeing where your disk space went.
 - **Largest files:** press `t` to list the biggest files anywhere below a folder.
 - **Careful deletes:** always asks first, and refuses to delete a folder with another disk mounted inside it.
 
-Linux only. Needs Python 3.9 or later and nothing else.
+Linux only. Needs Python 3.10 or later and nothing else.
 
 ## Install
 
