@@ -1,0 +1,29 @@
+# Records docs/demo.gif from demo/demo.tape and uploads it as an artifact.
+# Download it from the run and commit it to update the README demo.
+name: Demo GIF
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths: ["demo/**", ".github/workflows/demo.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install .
+      - run: sh demo/make-tree.sh ~/demo
+      - uses: charmbracelet/vhs-action@v2
+        with:
+          path: demo/demo.tape
+      - uses: actions/upload-artifact@v7
+        with:
+          name: demo-gif
+          path: docs/demo.gif
