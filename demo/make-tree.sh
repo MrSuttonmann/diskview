@@ -13,7 +13,7 @@ file "Downloads/ubuntu-26.04-desktop-amd64.iso" 520M
 file "Downloads/game-setup.exe" 160M
 file "Downloads/invoice-1182.pdf" 240K
 for y in 2023 2024 2025; do
-  for i in $(seq -w 1 40); do file "Pictures/$y/IMG_$y$i.jpg" "$((2 + i % 5))M"; done
+  for i in $(seq -w 1 40); do file "Pictures/$y/IMG_$y$i.jpg" "$((2 + ${i#0} % 5))M"; done
 done
 for p in left-pad lodash react typescript webpack esbuild; do
   for i in $(seq 1 12); do file "Projects/webapp/node_modules/$p/dist/chunk$i.js" "$((300 + i * 37))K"; done
