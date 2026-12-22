@@ -1,3 +1,11 @@
+diskview (1.0.1) unstable; urgency=medium
+
+  * Publish to PyPI as diskview-tui.
+  * Require Python 3.10 or later.
+  * Add an animated demo to the README.
+
+ -- Ted Hyde <MrSuttonmann@users.noreply.github.com>  Tue, 22 Dec 2026 21:00:00 +0000
+
 diskview (1.0.0) unstable; urgency=medium
 
   * Initial release.
