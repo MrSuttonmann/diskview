@@ -4,7 +4,7 @@
 
 A friendly terminal UI for seeing where your disk space went.
 
-![diskview showing a home folder sorted by size](docs/screenshot.svg)
+![diskview: the filesystems overview, then exploring a home folder by size](https://raw.githubusercontent.com/MrSuttonmann/diskview/main/docs/demo.gif)
 
 - **Overview:** every mounted filesystem and how full it is.
 - **Live results:** folders fill in and re-sort while the scan runs, and you can open any folder before the scan reaches it.
