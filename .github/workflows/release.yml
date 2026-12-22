@@ -40,6 +40,27 @@ jobs:
           TAG: ${{ github.ref_name }}
         run: gh release create "$TAG" dist/*.deb --verify-tag --generate-notes
 
+  pypi:
+    needs: deb
+    runs-on: ubuntu-latest
+    # Uses PyPI trusted publishing: no token, PyPI trusts this workflow and environment.
+    environment:
+      name: pypi
+      url: https://pypi.org/project/diskview-tui/
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Build the sdist and wheel
+        run: |
+          pip install build twine
+          python -m build
+          twine check --strict dist/*
+      - uses: pypa/gh-action-pypi-publish@release/v1
+
   apt-repo:
     needs: deb
     # Set the repository variable APT_REPO to "true" once the signing key is in place.

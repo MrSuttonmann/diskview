@@ -33,7 +33,7 @@ Or download the `.deb` from the [latest release](https://github.com/MrSuttonmann
 ### pipx
 
 ```sh
-pipx install git+https://github.com/MrSuttonmann/diskview
+pipx install diskview-tui
 ```
 
 ## Use
@@ -96,7 +96,7 @@ dpkg-buildpackage -us -uc -b    # writes ../diskview_*_all.deb
 1. Set the new version in `src/diskview/__init__.py`, and add an entry for it to `debian/changelog`. A test checks that they match.
 2. Commit, then push a matching tag: `git tag v1.0.1 && git push origin main v1.0.1`
 
-GitHub Actions then tests and builds the `.deb`, attaches it to a GitHub release, and updates the apt repository.
+GitHub Actions then tests and builds the `.deb`, attaches it to a GitHub release, publishes to PyPI, and updates the apt repository.
 
 ### Setting up the apt repository (once)
 
