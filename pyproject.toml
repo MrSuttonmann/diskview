@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "diskview"
+name = "diskview-tui"
 description = "A friendly terminal UI for seeing disk space and usage by folder"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -40,6 +40,9 @@ path = "src/diskview/__init__.py"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/diskview"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "README.md", "LICENSE"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
