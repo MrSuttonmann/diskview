@@ -1,0 +1,72 @@
+# Push a tag such as v1.0.0 to publish a release. See "Releasing" in the README.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Tag must match the package version
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          version=$(sed -n 's/^__version__ = "\(.*\)"$/\1/p' src/diskview/__init__.py)
+          test "$TAG" = "v$version" || { echo "tag $TAG, but version is $version"; exit 1; }
+
+  deb:
+    needs: check
+    uses: ./.github/workflows/deb.yml
+
+  github-release:
+    needs: deb
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: deb
+          path: dist
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}
+        run: gh release create "$TAG" dist/*.deb --verify-tag --generate-notes
+
+  apt-repo:
+    needs: deb
+    # Set the repository variable APT_REPO to "true" once the signing key is in place.
+    if: vars.APT_REPO == 'true'
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: deb
+          path: dist
+      - name: Build the signed repository
+        env:
+          APT_SIGNING_KEY: ${{ secrets.APT_SIGNING_KEY }}
+        run: |
+          sudo apt-get update && sudo apt-get install -y apt-utils gnupg
+          printf '%s' "$APT_SIGNING_KEY" | gpg --batch --import
+          key=$(gpg --list-secret-keys --with-colons | awk -F: '/^fpr/ { print $10; exit }')
+          scripts/build-apt-repo.sh dist apt-repo "$key"
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: apt-repo
+      - id: deploy
+        uses: actions/deploy-pages@v5

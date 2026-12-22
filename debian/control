@@ -1,0 +1,28 @@
+Source: diskview
+Section: utils
+Priority: optional
+Maintainer: Ted Hyde <MrSuttonmann@users.noreply.github.com>
+Build-Depends: debhelper-compat (= 13),
+               dh-sequence-python3,
+               pybuild-plugin-pyproject,
+               python3-all,
+               python3-hatchling,
+               python3-pyte <!nocheck>,
+               python3-pytest <!nocheck>
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+Homepage: https://github.com/MrSuttonmann/diskview
+Vcs-Git: https://github.com/MrSuttonmann/diskview.git
+Vcs-Browser: https://github.com/MrSuttonmann/diskview
+X-Python3-Version: >= 3.9
+
+Package: diskview
+Architecture: all
+Depends: ${misc:Depends}, ${python3:Depends}
+Description: friendly terminal UI for seeing where disk space went
+ diskview shows how full each mounted filesystem is, then lets you drill down
+ into folders sorted by size. Results appear while the scan is still running,
+ and folders can be opened before the scan reaches them.
+ .
+ It can also list the largest files below any folder, and delete files and
+ folders after asking for confirmation.

@@ -1,0 +1,21 @@
+__pycache__/
+*.egg-info/
+*.py[cod]
+.coverage
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.venv/
+build/
+dist/
+
+# Debian build output
+/.pybuild/
+/apt-repo/
+/debian/.debhelper/
+/debian/debhelper-build-stamp
+/debian/diskview/
+/debian/files
+/debian/*.debhelper
+/debian/*.log
+/debian/*.substvars

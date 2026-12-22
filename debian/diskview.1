@@ -1,0 +1,84 @@
+.TH DISKVIEW 1 "December 2026" "diskview 1.0.0" "User Commands"
+.SH NAME
+diskview \- see where your disk space went
+.SH SYNOPSIS
+.B diskview
+.RI [ options ]
+.RI [ path ]
+.SH DESCRIPTION
+.B diskview
+is a terminal user interface for exploring disk usage.
+Without a
+.I path
+it lists the mounted filesystems and how full they are.
+With one, it scans that folder straight away.
+.PP
+Sizes are real disk usage by default, like
+.BR du (1).
+Hard-linked files are counted once.
+Other filesystems mounted inside the scanned folder are listed but not entered.
+.SH OPTIONS
+.TP
+.BR \-x ", " \-\-cross\-fs
+Follow into other mounted filesystems while scanning.
+.TP
+.BR \-A ", " \-\-all
+Show virtual filesystems (tmpfs, overlay, squashfs and so on) in the overview.
+.TP
+.BR \-a ", " \-\-apparent
+Start by showing apparent file sizes instead of disk usage.
+.TP
+.BR \-j ", " \-\-jobs " " \fIN\fR
+Number of parallel scan workers.
+The default is the number of CPUs, between 2 and 16.
+Use 1 for a gentle scan without worker processes.
+.TP
+.B \-\-no\-mouse
+Don't capture the mouse, which keeps the terminal's normal text selection.
+.TP
+.B \-\-version
+Show the version and exit.
+.TP
+.BR \-h ", " \-\-help
+Show a summary of the options and exit.
+.SH KEYS
+.TP
+.B Up, Down, j, k
+Move the cursor.
+.TP
+.B Enter, Right, l
+Open a folder or filesystem.
+.TP
+.B Backspace, Left, h
+Go up a level.
+.TP
+.B s
+Sort by size, name or item count.
+.TP
+.B a
+Switch between disk usage and apparent size.
+.TP
+.B t
+List the largest files below this folder.
+.TP
+.B d
+Delete the selected item, after confirmation.
+.TP
+.B r
+Rescan.
+.TP
+.B m
+Go back to the list of filesystems.
+.TP
+.B ?
+Show all keys.
+.TP
+.B q
+Quit.
+.SH EXAMPLES
+.TP
+.B sudo diskview /
+Scan the whole disk, including folders only root can read.
+.SH SEE ALSO
+.BR df (1),
+.BR du (1)

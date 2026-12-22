@@ -1,0 +1,32 @@
+name: Build .deb
+
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install build tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            debhelper dh-python lintian pybuild-plugin-pyproject \
+            python3-all python3-hatchling python3-pyte python3-pytest
+      - name: Build (also runs the tests)
+        run: dpkg-buildpackage -us -uc -b
+      - name: Check the package
+        run: lintian --fail-on error ../diskview_*.deb
+      - name: Install it and run it
+        run: |
+          sudo apt-get install -y ../diskview_*_all.deb
+          diskview --version
+      - run: mkdir dist && mv ../diskview_*_all.deb dist/
+      - uses: actions/upload-artifact@v7
+        with:
+          name: deb
+          path: dist/*.deb

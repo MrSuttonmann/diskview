@@ -1,0 +1,64 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "diskview"
+description = "A friendly terminal UI for seeing disk space and usage by folder"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ted Hyde" }]
+keywords = ["disk", "usage", "tui", "curses", "du", "ncdu"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console :: Curses",
+    "Intended Audience :: End Users/Desktop",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Filesystems",
+    "Topic :: Utilities",
+    "Typing :: Typed",
+]
+dependencies = []
+dynamic = ["version"]
+
+[project.urls]
+Homepage = "https://github.com/MrSuttonmann/diskview"
+Issues = "https://github.com/MrSuttonmann/diskview/issues"
+
+[project.optional-dependencies]
+dev = ["mypy>=1.8", "pyte>=0.8", "pytest>=7.4", "ruff>=0.6"]
+
+[project.scripts]
+diskview = "diskview.cli:main"
+
+[tool.hatch.version]
+path = "src/diskview/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/diskview"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["B", "C4", "E", "F", "I", "N", "RUF", "SIM", "UP", "W"]
+ignore = [
+    "RUF001", # box-drawing and arrow characters are intentional
+    "RUF002",
+    "RUF003",
+]
+
+[tool.mypy]
+python_version = "3.10"
+files = ["src"]
+strict = true

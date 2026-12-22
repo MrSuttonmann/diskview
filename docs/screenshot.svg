@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864 366" font-family="ui-monospace,Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="14" role="img" aria-label="diskview showing a home folder sorted by size"><rect width="100%" height="100%" rx="8" fill="#14181f"/>
+<rect x="12.0" y="12" width="840.3" height="19" fill="#56c8d8"/>
+<text x="20.4" y="26" textLength="176.4" fill="#14181f" xml:space="preserve" font-weight="bold">◆ diskview  /home/ted</text>
+<text x="20.4" y="64" textLength="33.6" fill="#d5dae2" xml:space="preserve">Disk</text>
+<rect x="121.2" y="53" width="56.7" height="13" fill="#8ec07c"/>
+<text x="180.0" y="64" textLength="151.2" fill="#d5dae2" xml:space="preserve" opacity=".45">··················</text>
+<text x="348.0" y="64" textLength="67.2" fill="#8ec07c" xml:space="preserve" font-weight="bold">27% full</text>
+<text x="432.0" y="64" textLength="386.4" fill="#d5dae2" xml:space="preserve">·  19.6 GiB of 72.1 GiB used  ·  52.5 GiB free</text>
+<text x="20.4" y="83" textLength="92.4" fill="#d5dae2" xml:space="preserve">This folder</text>
+<text x="121.2" y="83" textLength="168.0" fill="#d5dae2" xml:space="preserve" font-weight="bold">4.9 GiB in 591 items</text>
+<text x="306.0" y="83" textLength="285.6" fill="#d5dae2" xml:space="preserve">·  sorted by size ↓  ·  disk usage</text>
+<text x="608.4" y="83" textLength="226.8" fill="#8ec07c" xml:space="preserve">✓ 339 files scanned in 0.1s</text>
+<text x="70.8" y="121" textLength="411.6" fill="#d5dae2" xml:space="preserve">SIZE   SHARE                          ITEMS  NAME</text>
+<text x="45.6" y="140" textLength="58.8" fill="#d5dae2" xml:space="preserve" font-weight="bold">2.0 GiB</text>
+<text x="121.2" y="140" textLength="42.0" fill="#d5dae2" xml:space="preserve">40.3%</text>
+<rect x="180.0" y="129" width="67.2" height="13" fill="#e5c07b"/>
+<text x="247.2" y="140" textLength="184.8" fill="#d5dae2" xml:space="preserve">············         2</text>
+<text x="448.8" y="140" textLength="58.8" fill="#61afef" xml:space="preserve" font-weight="bold">Videos/</text>
+<rect x="12.0" y="145" width="8.7" height="19" fill="#3a3a3a"/>
+<rect x="12.0" y="145" width="4.2" height="19" fill="#5fffff"/>
+<rect x="20.4" y="145" width="84.3" height="19" fill="#3a3a3a"/>
+<text x="45.6" y="159" textLength="58.8" fill="#eeeeee" xml:space="preserve" font-weight="bold">900 MiB</text>
+<rect x="104.4" y="145" width="75.9" height="19" fill="#3a3a3a"/>
+<text x="121.2" y="159" textLength="42.0" fill="#eeeeee" xml:space="preserve">18.0%</text>
+<rect x="180.0" y="145" width="33.9" height="19" fill="#3a3a3a"/>
+<rect x="180.0" y="148" width="30.5" height="13" fill="#87ff87"/>
+<rect x="213.6" y="145" width="235.5" height="19" fill="#3a3a3a"/>
+<text x="213.6" y="159" textLength="218.4" fill="#eeeeee" xml:space="preserve">················         1</text>
+<rect x="448.8" y="145" width="84.3" height="19" fill="#3a3a3a"/>
+<text x="448.8" y="159" textLength="84.0" fill="#87d7ff" xml:space="preserve" font-weight="bold">Downloads/</text>
+<rect x="532.8" y="145" width="319.5" height="19" fill="#3a3a3a"/>
+<text x="45.6" y="178" textLength="58.8" fill="#d5dae2" xml:space="preserve" font-weight="bold">761 MiB</text>
+<text x="121.2" y="178" textLength="42.0" fill="#d5dae2" xml:space="preserve">15.2%</text>
+<rect x="180.0" y="167" width="25.2" height="13" fill="#8ec07c"/>
+<text x="205.2" y="178" textLength="226.8" fill="#d5dae2" xml:space="preserve">·················       484</text>
+<text x="448.8" y="178" textLength="75.6" fill="#61afef" xml:space="preserve" font-weight="bold">projects/</text>
+<text x="45.6" y="197" textLength="58.8" fill="#d5dae2" xml:space="preserve" font-weight="bold">650 MiB</text>
+<text x="121.2" y="197" textLength="42.0" fill="#d5dae2" xml:space="preserve">13.0%</text>
+<rect x="180.0" y="186" width="22.1" height="13" fill="#8ec07c"/>
+<text x="205.2" y="197" textLength="226.8" fill="#d5dae2" xml:space="preserve">·················        93</text>
+<text x="448.8" y="197" textLength="75.6" fill="#61afef" xml:space="preserve" font-weight="bold">Pictures/</text>
+<text x="45.6" y="216" textLength="117.6" fill="#d5dae2" xml:space="preserve">300 MiB   6.0%</text>
+<rect x="180.0" y="205" width="10.5" height="13" fill="#8ec07c"/>
+<text x="196.8" y="216" textLength="361.2" fill="#d5dae2" xml:space="preserve">··················            backup.tar.gz</text>
+<text x="45.6" y="235" textLength="58.8" fill="#d5dae2" xml:space="preserve" font-weight="bold">210 MiB</text>
+<text x="129.6" y="235" textLength="33.6" fill="#d5dae2" xml:space="preserve">4.2%</text>
+<rect x="180.0" y="224" width="7.4" height="13" fill="#8ec07c"/>
+<text x="188.4" y="235" textLength="243.6" fill="#d5dae2" xml:space="preserve">···················         1</text>
+<text x="448.8" y="235" textLength="50.4" fill="#61afef" xml:space="preserve" font-weight="bold">Music/</text>
+<text x="45.6" y="254" textLength="58.8" fill="#d5dae2" xml:space="preserve" font-weight="bold">160 MiB</text>
+<text x="129.6" y="254" textLength="33.6" fill="#d5dae2" xml:space="preserve">3.2%</text>
+<rect x="180.0" y="243" width="5.2" height="13" fill="#8ec07c"/>
+<text x="188.4" y="254" textLength="243.6" fill="#d5dae2" xml:space="preserve">···················         2</text>
+<text x="448.8" y="254" textLength="58.8" fill="#61afef" xml:space="preserve" font-weight="bold">.cache/</text>
+<text x="37.2" y="273" textLength="126.0" fill="#d5dae2" xml:space="preserve">12.0 KiB   0.0%</text>
+<rect x="180.0" y="262" width="1.1" height="13" fill="#8ec07c"/>
+<text x="188.4" y="273" textLength="336.0" fill="#d5dae2" xml:space="preserve">···················            notes.txt</text>
+<text x="20.4" y="349" textLength="16.8" fill="#56c8d8" xml:space="preserve" font-weight="bold">↑↓</text>
+<text x="45.6" y="349" textLength="33.6" fill="#d5dae2" xml:space="preserve">move</text>
+<text x="96.0" y="349" textLength="42.0" fill="#56c8d8" xml:space="preserve" font-weight="bold">Enter</text>
+<text x="146.4" y="349" textLength="33.6" fill="#d5dae2" xml:space="preserve">open</text>
+<text x="196.8" y="349" textLength="8.4" fill="#56c8d8" xml:space="preserve" font-weight="bold">⌫</text>
+<text x="213.6" y="349" textLength="16.8" fill="#d5dae2" xml:space="preserve">up</text>
+<text x="247.2" y="349" textLength="8.4" fill="#56c8d8" xml:space="preserve" font-weight="bold">s</text>
+<text x="264.0" y="349" textLength="33.6" fill="#d5dae2" xml:space="preserve">sort</text>
+<text x="314.4" y="349" textLength="8.4" fill="#56c8d8" xml:space="preserve" font-weight="bold">a</text>
+<text x="331.2" y="349" textLength="67.2" fill="#d5dae2" xml:space="preserve">apparent</text>
+<text x="415.2" y="349" textLength="8.4" fill="#56c8d8" xml:space="preserve" font-weight="bold">t</text>
+<text x="432.0" y="349" textLength="109.2" fill="#d5dae2" xml:space="preserve">largest files</text>
+<text x="558.0" y="349" textLength="8.4" fill="#56c8d8" xml:space="preserve" font-weight="bold">d</text>
+<text x="574.8" y="349" textLength="50.4" fill="#d5dae2" xml:space="preserve">delete</text>
+<text x="642.0" y="349" textLength="8.4" fill="#56c8d8" xml:space="preserve" font-weight="bold">r</text>
+<text x="658.8" y="349" textLength="50.4" fill="#d5dae2" xml:space="preserve">rescan</text>
+<text x="726.0" y="349" textLength="8.4" fill="#56c8d8" xml:space="preserve" font-weight="bold">m</text>
+<text x="742.8" y="349" textLength="92.4" fill="#d5dae2" xml:space="preserve">filesystems</text>
+</svg>

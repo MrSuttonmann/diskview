@@ -1,0 +1,10 @@
+#!/usr/bin/make -f
+
+export PYBUILD_NAME = diskview
+
+%:
+	dh $@ --buildsystem=pybuild
+
+# Ubuntu defaults to zstd, which older Debian releases can't unpack.
+override_dh_builddeb:
+	dh_builddeb -- -Zxz
